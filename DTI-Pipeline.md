@@ -22,5 +22,12 @@ Welcome to the TRIC_pipelines wiki!
 - edit the acqparams.txt, calculate the missing values!  
 
 
+## The thing with non_FA pipelines....
+
+
+Copy data FA into nonFA folder
+
+Copy and rename data of MD/L/RD/AD into this folder?
+
 
 

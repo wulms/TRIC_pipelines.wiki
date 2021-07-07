@@ -1,3 +1,5 @@
+## Input data in a BIDS folder
+
 ```bash
 └── sourcedata
     ├── sub-AD67003
@@ -58,6 +60,8 @@
                 └── sub-AD67004_ses-s1_task-stim2_bold.nii.gz
 ```
 
+## Setup parameters
+the acqparams.txt needs to be edited manually
 
 ```bash
 ├── derived
@@ -66,6 +70,8 @@
 │       │   ├── acqparams.txt
 │       │   └── index.txt
 ```
+
+## This is the preprocessing before TBSS including topup correction (if selected), and eddy.
 
 ```bash
 │       ├── 1_preprocessing
@@ -149,6 +155,8 @@
 ```
 
 
+## This is the TBSS output
+
 ```bash
 │       ├── 2_tbss_fdt
 │       │   ├── sub-AD67003
@@ -179,6 +187,7 @@
 │       │               └── sub-AD67004_ses-s1_dwi_fdt_V3.nii.gz
 ```
 
+## This is the TBSS FA output
 
 ```bash
 │       ├── 3_tbss
@@ -231,7 +240,7 @@
 │       │           ├── mean_FA_skeleton.nii.gz
 │       │           └── thresh.txt
 ```
-
+## This is the TBSS nonFA output
 
 ```bash
 │       └── 4_nonFA_copy_chaos
